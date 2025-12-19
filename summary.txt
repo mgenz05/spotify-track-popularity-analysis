@@ -1,0 +1,26 @@
+SPOTIFY GENRE POPULARITY ANALYSIS
+==================================
+
+Dataset: 19,087 songs, 15 subgenres, 2010-2020
+Tools: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+
+CONCLUSIONS:
+- Low R^2 (0.19) reveals popularity driven by external factors besides those covered in the dataset (genre, year, audio features)
+- Energy most impactful audio feature: high energy songs are LESS popular than lower energy songs
+- Latin/urban genres surging: +10-14 points projected by 2025
+- EDM declining: -3 to -7 points projected by 2025
+
+SKILLS DEMONSTRATED:
+- Data cleaning & preprocessing
+- Exploratory data analysis
+- Linear regression modeling
+- Cross validation & model evaluation
+- Feature importance analysis
+- Data visualization
+- Statistical interpretation
+- Trend forecasting
+
+FILES:
+- spotify_analysis.ipynb (Jupyter notebook file)
+- spotify_analysis.html (shareable file)
+- spotify_clean_final.csv (cleaned dataset)
