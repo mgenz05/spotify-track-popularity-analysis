@@ -28,12 +28,12 @@ This project explores what makes songs popular on Spotify through analysis of au
 
 ## How to Run
 
-### Prerequisites
+### Prerequisite Libraries
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 ```
 
-### Steps
+### Steps to Run
 1. Clone this repository
 ```bash
 git clone https://github.com/mgenz05/spotify-track-popularity-analysis-2025.git
