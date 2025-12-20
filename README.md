@@ -1,6 +1,6 @@
 # Spotify Genre Popularity Analysis 2025
 
-An analysis of 19K+ songs between the years 2010-2020 using Spotify's popularity metric to identify trends that would make a song popular or unpopular using Python and machine learning.
+An analysis of 19K+ songs between the years 2010-2020 using Spotify's popularity metric to identify current trends and predict future trends among music genres using Python and machine learning.
 
 ![Python](https://img.shields.io/badge/Python-3.14.2+-blue.svg)
 ![Pandas](https://img.shields.io/badge/Pandas-2.0+-green.svg)
@@ -61,7 +61,7 @@ spotify-track-popularity-analysis-2025/
 
 1. Data Exploration: Analyzed popularity distribution and subgenre characteristics
 2. Trend Analysis: Identified genre popularity changes from 2010-2020
-3. Regression Modeling: Built 3 progressive models (year, year+genre, year+genre+audio features)
+3. Regression Modeling: Built 3 progressive models (year, year and genre, year and genre and audio features)
 4. Feature Importance: Determined which factors most influence popularity
 5. Future Predictions: Projected 2025 genre rankings using linear trends
 
