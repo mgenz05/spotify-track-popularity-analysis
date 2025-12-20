@@ -10,14 +10,6 @@ An analysis of 19K+ songs between the years 2010-2020 using Spotify's popularity
 
 This project explores what makes songs popular on Spotify through analysis of audio/musical characteristics, genre trends, and temporal patterns by way of linear regression modeling and trend analysis.
 
-## Findings
-
-- Low predictive power (R² = 0.19) reveals that musical features, genre, and release year explain only ~19% of popularity variance. External factors such as artist fame and marketing are the real primary factors.
-- Energy is most impactful audio feature (coefficient: -29.4): Mainstream audiences prefer moderate or low energy songs over high energy songs and genres like EDM
-- Latin and urban genres are surging: Urban contemporary projected to reach 71 popularity by 2025 (+14 points)
-- Electronic dance genres declining: Tropical and dance pop projected to lose 4-7 popularity points by 2025
-- Vocals matter: Instrumental tracks show -8.4 coefficient penalty
-
 ## Technologies & Libraries
 
 - Python 3.14.2
@@ -73,6 +65,14 @@ spotify-track-popularity-analysis/
 4. Feature Importance: Determined which factors most influence popularity
 5. Future Predictions: Projected 2025 genre rankings using linear trends
 
+## Findings
+
+- Low predictive power (R² = 0.19) reveals that musical features, genre, and release year explain only ~19% of popularity variance. External factors such as artist fame and marketing are the real primary factors.
+- Energy is most impactful audio feature (coefficient: -29.4): Mainstream audiences prefer moderate or low energy songs over high energy songs and genres like EDM
+- Latin and urban genres are surging: Urban contemporary projected to reach 71 popularity by 2025 (+14 points)
+- Electronic dance genres declining: Tropical and dance pop projected to lose 4-7 popularity points by 2025
+- Vocals matter: Instrumental tracks show -8.4 coefficient penalty
+
 ## Model Performance
 
 | Model | Features | R² Score | Key Insight |
@@ -86,10 +86,6 @@ spotify-track-popularity-analysis/
 - Incorporate artist metadata (follower count, previous hits)
 - Include social media metrics
 - Analyze lyrical content using NLP
-
-## About
-
-This project was developed as a portfolio piece to demonstrate data science and machine learning skills for internship applications.
 
 **Connect with me:**
 - LinkedIn: https://www.linkedin.com/in/michael-genzone/
