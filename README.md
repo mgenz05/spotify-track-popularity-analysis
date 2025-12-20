@@ -1,4 +1,4 @@
-# Spotify Genre Popularity Analysis (2010-2020)
+# Spotify Genre Popularity Analysis 2025
 
 An analysis of 19K+ songs between the years 2010-2020 using Spotify's popularity metric to identify trends that would make a song popular or unpopular using Python and machine learning.
 
@@ -36,8 +36,8 @@ pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 ### Steps
 1. Clone this repository
 ```bash
-git clone https://github.com/mgenz05/spotify-track-popularity-analysis.git
-cd spotify-track-popularity-analysis
+git clone https://github.com/mgenz05/spotify-track-popularity-analysis-2025.git
+cd spotify-track-popularity-analysis-2025
 ```
 
 2. Launch Jupyter Notebook
@@ -49,7 +49,7 @@ jupyter notebook
 
 ## Project Structure
 ```
-spotify-track-popularity-analysis/
+spotify-track-popularity-analysis-2025/
 │
 ├── spotify_analysis.ipynb          # Main analysis notebook
 ├── spotify_clean_final.csv         # Cleaned dataset
