@@ -36,8 +36,8 @@ pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 ### Steps to Run
 1. Clone this repository
 ```bash
-git clone https://github.com/mgenz05/spotify-track-popularity-analysis-2025.git
-cd spotify-track-popularity-analysis-2025
+git clone https://github.com/mgenz05/spotify-genre-popularity-analysis-2025.git
+cd spotify-genre-popularity-analysis-2025
 ```
 
 2. Launch Jupyter Notebook
@@ -49,7 +49,7 @@ jupyter notebook
 
 ## Project Structure
 ```
-spotify-track-popularity-analysis-2025/
+spotify-genre-popularity-analysis-2025/
 │
 ├── spotify_analysis.ipynb          # Main analysis notebook
 ├── spotify_clean_final.csv         # Cleaned dataset
