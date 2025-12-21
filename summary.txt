@@ -1,5 +1,5 @@
-SPOTIFY GENRE POPULARITY ANALYSIS
-==================================
+SPOTIFY GENRE POPULARITY ANALYSIS 2025
+======================================
 
 Dataset: 19,087 songs, 15 subgenres, 2010-2020
 Tools: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
